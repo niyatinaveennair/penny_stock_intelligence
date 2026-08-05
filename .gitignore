@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Generated data — rebuilt by database.py
+data/database.db
+
+# Note: data/daily_scan.csv IS committed on purpose — it's a real scan
+# snapshot so `streamlit run app.py` works on a fresh clone without
+# needing API keys or a fetch first.
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
+.DS_Store

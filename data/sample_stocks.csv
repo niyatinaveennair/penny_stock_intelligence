@@ -1,0 +1,21 @@
+ticker,company_name,price,daily_change_pct,volume,average_volume,relative_volume,market_cap,sector,news_catalyst,sentiment_score,volatility_score
+AAPL,Apple Inc,145.30,1.25,5000000,4000000,1.25,2400000000000,Technology,Earnings Beat,72,35
+TSLA,Tesla Inc,245.50,-2.10,8000000,6000000,1.33,780000000000,Automotive,Product Launch,65,78
+GME,GameStop Corp,12.40,15.30,25000000,3000000,8.33,4200000000,Retail,Reddit Buzz,88,95
+AMC,AMC Networks,4.20,8.75,18000000,2500000,7.20,1800000000,Entertainment,Short Squeeze,82,91
+SNDL,Sundial Growers,1.85,3.50,12000000,5000000,2.40,650000000,Cannabis,New Deal,60,70
+CLOV,Clover Health,2.10,-1.20,4500000,3500000,1.29,720000000,Healthcare,FDA News,45,65
+EXPR,Express Inc,3.75,22.40,30000000,1000000,30.00,290000000,Retail,Meme Stock,91,98
+BB,BlackBerry Ltd,4.90,5.60,9000000,4000000,2.25,2700000000,Technology,Partnership,68,72
+NOK,Nokia Corp,3.85,2.30,7000000,5500000,1.27,21000000000,Telecommunications,Contract Win,55,40
+NAKD,Naked Brand Group,0.85,18.90,45000000,8000000,5.63,95000000,Consumer Goods,Viral Post,85,97
+ILUS,Ilustrato Pictures,0.12,35.00,60000000,2000000,30.00,45000000,Technology,Partnership,78,99
+MMAT,Meta Materials,0.95,4.20,6000000,4500000,1.33,280000000,Materials,Patent News,52,68
+IDEX,Ideanomics,0.72,-3.50,8000000,6000000,1.33,310000000,Automotive,No News,38,75
+NKLA,Nikola Corp,1.20,-5.20,11000000,7000000,1.57,540000000,Automotive,Investigation,25,88
+WKHS,Workhorse Group,2.35,7.80,5500000,3000000,1.83,185000000,Automotive,Government Contract,70,80
+CIDM,Cinedigm Corp,1.15,2.10,2000000,1800000,1.11,115000000,Entertainment,New Deal,50,45
+ATOS,Athenex Inc,1.45,-8.30,9500000,5000000,1.90,175000000,Healthcare,Trial Failure,20,85
+SIGA,SIGA Technologies,9.80,12.50,3000000,1200000,2.50,580000000,Healthcare,FDA Approval,80,60
+PHUN,Phunware Inc,0.65,28.00,40000000,3000000,13.33,82000000,Technology,Social Buzz,87,96
+OCGN,Ocugen Inc,1.90,6.40,7000000,4000000,1.75,410000000,Healthcare,Vaccine News,65,72
